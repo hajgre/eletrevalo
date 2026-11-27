@@ -1,3 +1,3 @@
-Életrevaló! V2.10
-A V2.9 mentései megmaradnak. GitHub Pages: az index.html fájlt cseréld le. Visszaállítás: a V2.9 index.html fájlját töltsd vissza.
-Újdonság: animált bábu, mezőnkénti ugrás; csökkentett mozgás támogatása.
+Életrevaló! V2.11 – Családi kiadások
+A meglévő GitHub repository index.html fájlját cseréld le.
+Mentési kulcs változatlan. Visszaállítás: a V2.10 index.html visszatöltése (új küldetés közben mentett játék esetén előbb új játék indítása ajánlott).
