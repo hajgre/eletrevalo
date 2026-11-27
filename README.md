@@ -1,3 +1,3 @@
-Életrevaló! V2.19
-A V2.18 frissítése: 10 pozitív szerencsekártya, nincs követő küldetés.
-GitHub Pages: cseréld az index.html fájlt. Visszaállítás: V2.18 index.html. A mentési kulcs változatlan.
+# Életrevaló! V2.20
+GitHub Pages: replace index.html in the existing repository.
+V2.20: zero cash or uncovered mandatory expense ends the game. Utility bill deferral remains available. Save key unchanged. Rollback: restore V2.19 index.html.
