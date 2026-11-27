@@ -1,1 +1,1 @@
-Életrevaló V2.12 – 20 új élethelyzet. A meglévő index.html fájl cserélendő. Korábbi mentési kulcs változatlan. Visszaállítás: V2.11 index.html.
+V2.16 – Térhatású dobókocka, hat bábu szín. Feltöltés: az index.html cseréje a meglévő repositoryban. Visszaállítás: a V2.15 index.html visszatöltése. A mentési kulcs változatlan.
